@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/arkalevi/RiderProjects/MauiApp2/TugasJurnalModul3/obj/Debug/net9.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/arkalevi/RiderProjects/MauiApp2/TugasJurnalModul3/bin/Debug/net9.0-maccatalyst/maccatalyst-arm64/TugasJurnalModul3.app
