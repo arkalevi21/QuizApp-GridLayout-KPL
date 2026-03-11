@@ -1,29 +1,44 @@
-﻿namespace TugasJurnalModul3;
+﻿using System;
+using Microsoft.Maui.Controls;
 
-public partial class MainPage
+namespace TugasJurnalModul3
 {
-    public MainPage()
+    public partial class MainPage : ContentPage
     {
-        InitializeComponent();
-    }
-
-    // Logika untuk menangani klik tombol jawaban
-    private void OnAnswerClicked(object sender, EventArgs e)
-    {
-        var button = (Button)sender;
-        
-        // Cek apakah tombol yang diklik adalah jawaban A
-        if (button.Text == "A") 
+        public MainPage()
         {
-            // Menampilkan pesan jika benar
-            ResultLabel.Text = "Jawaban benar"; 
-            ResultLabel.TextColor = Colors.Green;
+            InitializeComponent();
         }
-        else 
+
+        private async void OnAnswerClicked(object sender, EventArgs e)
         {
-            // Menampilkan pesan jika salah
-            ResultLabel.Text = "Jawaban salah"; 
-            ResultLabel.TextColor = Colors.Red;
+            var button = (Button)sender;
+
+            Color originalColor = Colors.Gray;
+
+            button.BorderColor = Color.FromArgb("#4B0082"); 
+            button.BorderWidth = 5;
+
+            if (button.Text == "A") 
+            {
+                button.BackgroundColor = Colors.Green;
+                ResultLabel.Text = "Jawaban benar";
+                ResultLabel.TextColor = Colors.Green;
+            }
+            else 
+            {
+                button.BackgroundColor = Colors.Red;
+                ResultLabel.Text = "Jawaban salah";
+                ResultLabel.TextColor = Colors.Red;
+            }
+
+            this.IsEnabled = false; 
+            await Task.Delay(1000);
+            this.IsEnabled = true;
+
+            button.BackgroundColor = originalColor;
+            button.BorderColor = Colors.Transparent;
+            ResultLabel.Text = "";
         }
     }
 }

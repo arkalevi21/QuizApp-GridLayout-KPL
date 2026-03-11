@@ -1,12 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="TugasJurnalModul3.MainPage">
+             x:Class="TugasJurnalModul3.MainPage"
+             BackgroundColor="White">
 
     <VerticalStackLayout Spacing="25" Padding="30" VerticalOptions="Center">
         
         <Label Text="Apa fungsi utama dari GUI Builder?" 
                FontSize="22" 
+               TextColor="Black"
                HorizontalOptions="Center" 
                HorizontalTextAlignment="Center" />
 
@@ -15,10 +17,17 @@
               ColumnSpacing="15" 
               RowSpacing="15">
 
-            <Button Grid.Row="0" Grid.Column="0" Text="A" Clicked="OnAnswerClicked" HeightRequest="60" />
-            <Button Grid.Row="0" Grid.Column="1" Text="B" Clicked="OnAnswerClicked" HeightRequest="60" />
-            <Button Grid.Row="1" Grid.Column="0" Text="C" Clicked="OnAnswerClicked" HeightRequest="60" />
-            <Button Grid.Row="1" Grid.Column="1" Text="D" Clicked="OnAnswerClicked" HeightRequest="60" />
+            <Button Grid.Row="0" Grid.Column="0" Text="A" Clicked="OnAnswerClicked" 
+                    BackgroundColor="Gray" BorderColor="Transparent" BorderWidth="5" />
+            
+            <Button Grid.Row="0" Grid.Column="1" Text="B" Clicked="OnAnswerClicked" 
+                    BackgroundColor="Gray" BorderColor="Transparent" BorderWidth="5" />
+            
+            <Button Grid.Row="1" Grid.Column="0" Text="C" Clicked="OnAnswerClicked" 
+                    BackgroundColor="Gray" BorderColor="Transparent" BorderWidth="5" />
+            
+            <Button Grid.Row="1" Grid.Column="1" Text="D" Clicked="OnAnswerClicked" 
+                    BackgroundColor="Gray" BorderColor="Transparent" BorderWidth="5" />
         </Grid>
 
         <Label x:Name="ResultLabel" 
